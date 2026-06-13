@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 대한민국 커피 시장 트렌드 & 오피스 상권 카페 성공 전략</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        espresso: '#251B15',
+                        linen: '#FAF8F5',
+                        latte: '#F3ECE6',
+                        sage: '#3F5E4D',
+                        gold: '#C5A880',
+                        darkSage: '#2D4437'
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans KR', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF8F5;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A880;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3F5E4D;
+        }
+    </style>
+</head>
+<body class="bg-linen text-espresso font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-latte px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="font-serif text-xl md:text-2xl font-bold tracking-wider text-sage">COFFEE INSIGHT</span>
+                <span class="text-xs px-2 py-0.5 bg-gold/20 text-espresso rounded-full font-medium">2025/2026</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#trends" class="hover:text-sage transition">시장 트렌드</a>
+                <a href="#strategies" class="hover:text-sage transition">3대 성공 전략</a>
+                <a href="#zoning" class="hover:text-sage transition">공간 이원화 모델</a>
+                <a href="#calculator" class="hover:text-sage transition">피크타임 계산기</a>
+                <a href="#diagnostic" class="hover:text-sage transition">우리 매장 진단</a>
+            </div>
+            <a href="#diagnostic" class="bg-sage text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-darkSage transition shadow-sm">
+                맞춤 솔루션 진단
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-latte overflow-hidden py-20 lg:py-32">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(197,168,128,0.15),transparent_50%)]"></div>
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center space-x-2 bg-sage/10 text-sage px-3 py-1 rounded-full text-sm font-semibold">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>2025-2026 오피스 상권 집중 리포트</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight font-sans text-espresso">
+                    점심시간 <span class="text-sage border-b-4 border-gold">90분의 전쟁</span>,<br>
+                    3040 직장인을 사로잡는 법
+                </h1>
+                <p class="text-base md:text-lg text-neutral-600 max-w-xl leading-relaxed">
+                    하루 매출의 70%가 단 1시간 반 만에 결정되는 오피스 상권 카페. 
+                    극도로 똑똑해지고 바빠진 3040 직장인을 완벽히 점유하기 위한 3대 특화 전략을 확인하세요.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
+                    <a href="#trends" class="bg-sage text-white px-8 py-4 rounded-xl font-medium hover:bg-darkSage transition shadow-lg text-center">
+                        리포트 시작하기 <i class="fa-solid fa-arrow-right ml-2"></i>
+                    </a>
+                    <a href="#calculator" class="bg-white border border-latte text-espresso px-8 py-4 rounded-xl font-medium hover:bg-neutral-50 transition text-center shadow-sm">
+                        피크타임 매출 계산해보기
+                    </a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-neutral-200">
+                    <img src="https://modbar.com//wp-content/uploads/2023/08/Modbar-CombiniCafe-Scotland-03.jpg" 
+                         alt="Modern office area premium cafe design" 
+                         class="w-full h-full object-cover transform hover:scale-105 transition duration-500"
+                         onerror="this.src='https://placehold.co/600x600/e5e5e5/333333?text=Premium+Office+Cafe'">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-5 rounded-2xl shadow-xl border border-latte max-w-[240px]">
+                    <div class="flex items-center space-x-3">
+                        <div class="p-3 bg-gold/15 text-gold rounded-xl">
+                            <i class="fa-solid fa-clock-rotate-left text-2xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-neutral-500">점심 피크타임 매출 집중도</p>
+                            <p class="text-xl font-bold text-espresso">평균 70% 돌파</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Market Trends Section -->
+    <section id="trends" class="py-20 max-w-7xl mx-auto px-6">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="font-serif text-xs uppercase tracking-widest text-gold font-bold mb-3">Market Trends</h2>
+            <p class="text-3xl md:text-4xl font-bold text-espresso">2025 대한민국 커피 시장 핵심 동향</p>
+            <p class="text-neutral-500 mt-4">고물가 시대의 소비 심리와 스마트 디지털 기술의 융합이 만들어낸 세 가지 변화의 흐름입니다.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Trend 1 Card -->
+            <div class="bg-white p-8 rounded-2xl border border-latte shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-sage/10 text-sage flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-scale-unbalanced"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">초극단의 양극화 현상</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed mb-6">
+                        단순 수분과 카페인 충전을 지향하는 1,500원 이하의 극초저가 프랜차이즈가 일상적 거점을 장악한 반면, 주말이나 고급 경험을 원하는 고객들은 6,000원이 넘는 초고가 스페셜티 브랜드로 철저하게 분화되었습니다.
+                    </p>
+                </div>
+                <div class="bg-linen p-4 rounded-xl border border-latte text-xs text-neutral-500">
+                    <span class="font-semibold text-espresso">Key Data:</span> 일상 카페인 목적형 소비 vs 경험 가치 소비의 뚜렷한 분할
+                </div>
+            </div>
+
+            <!-- Trend 2 Card -->
+            <div class="bg-white p-8 rounded-2xl border border-latte shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-gold/10 text-gold flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-circle-nodes"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">목적형 소비의 정착</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed mb-6">
+                        "아메리카노는 가성비 좋은 저가 매장에서 사되, 동료와의 디저트 미팅이나 여유 있는 수다를 나눌 때는 스타벅스나 유명 디커베이커리 카페로 가겠다"는 목적형 의사결정이 정착되었습니다.
+                    </p>
+                </div>
+                <div class="bg-linen p-4 rounded-xl border border-latte text-xs text-neutral-500">
+                    <span class="font-semibold text-espresso">Key Data:</span> 오피스 밀집 구역 상권의 카페 점심 매출 집중 극대화
+                </div>
+            </div>
+
+            <!-- Trend 3 Card -->
+            <div class="bg-white p-8 rounded-2xl border border-latte shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-xl bg-sage/10 text-sage flex items-center justify-center mb-6 text-xl">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">퍼스널 커스텀의 일상화</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed mb-6">
+                        식물성 대체 밀크(오트밀크, 아몬드밀크), 카페인 걱정 없는 디카페인 원두 전환, 제로 슈거 트렌드에 대응하는 알룰로스 시럽 구비 등 건강을 세밀하게 통제하고 싶은 3040 직장인의 건강 지향적 커스터마이징이 대중화되었습니다.
+                    </p>
+                </div>
+                <div class="bg-linen p-4 rounded-xl border border-latte text-xs text-neutral-500 flex justify-between items-center">
+                    <div><span class="font-semibold text-espresso">Oat & Alternative Milk:</span> 45%</div>
+                    <div><span class="font-semibold text-espresso">Decaf:</span> 35%</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Customization Chart -->
+        <div class="mt-12 bg-latte rounded-3xl p-8 border border-neutral-200">
+            <h4 class="text-lg font-bold mb-6 text-center text-espresso"><i class="fa-solid fa-chart-pie mr-2 text-sage"></i>3040 오피스 인구 필수 주문 커스텀 비율</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Data Bar 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-neutral-200 shadow-sm">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-semibold text-sm">대체 오트/식물성 밀크 전환</span>
+                        <span class="text-sage font-bold text-lg">45%</span>
+                    </div>
+                    <div class="w-full bg-neutral-100 h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-sage h-2.5 rounded-full" style="width: 45%"></div>
+                    </div>
+                    <p class="text-xs text-neutral-500 mt-3">유당불내증 해소 및 식이섬유 충족을 위해 적극 선택</p>
+                </div>
+                <!-- Data Bar 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-neutral-200 shadow-sm">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-semibold text-sm">디카페인 옵션 요청</span>
+                        <span class="text-gold font-bold text-lg">35%</span>
+                    </div>
+                    <div class="w-full bg-neutral-100 h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-gold h-2.5 rounded-full" style="width: 35%"></div>
+                    </div>
+                    <p class="text-xs text-neutral-500 mt-3">불면을 피하고 오후 업무용 음료 조절을 위해 선택</p>
+                </div>
+                <!-- Data Bar 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-neutral-200 shadow-sm">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="font-semibold text-sm">대체 제로 슈가(알룰로스) 시럽</span>
+                        <span class="text-neutral-500 font-bold text-lg">20%</span>
+                    </div>
+                    <div class="w-full bg-neutral-100 h-2.5 rounded-full overflow-hidden">
+                        <div class="bg-neutral-400 h-2.5 rounded-full" style="width: 20%"></div>
+                    </div>
+                    <p class="text-xs text-neutral-500 mt-3">길티프리(Guilt-Free) 단맛을 원하는 헬시 플레저 트렌드</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategies Section -->
+    <section id="strategies" class="py-20 bg-espresso text-white relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-xs uppercase tracking-widest text-gold font-bold mb-3">Operational Framework</h2>
+                <p class="text-3xl md:text-4xl font-bold">오피스 상권 타겟 3대 실전 성공 전략</p>
+                <p class="text-neutral-400 mt-4">가장 핵심적이고 직접적으로 매출에 영향을 미치는 3요소를 완벽히 통제해야 승리할 수 있습니다.</p>
+            </div>
+
+            <!-- Strategy Grid -->
+            <div class="space-y-16">
+                <!-- Strategy 1: Speed -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="text-xs font-bold uppercase tracking-wider text-gold">Strategy 01</div>
+                        <h3 class="text-2xl md:text-3xl font-bold font-sans">
+                            "속도가 곧 고객 만족도"<br>스마트 피크타임 오더 자동화
+                        </h3>
+                        <p class="text-neutral-400 text-sm md:text-base leading-relaxed">
+                            점심시간 피크에 줄을 길게 서는 것은 고객 유실률을 최대 40%까지 높입니다. 주문에서 수령까지의 시간을 10초 단축할 때마다 시간당 수용 가능한 고객 수가 눈에 띄게 증가합니다.
+                        </p>
+                        <ul class="space-y-3 text-sm text-neutral-300">
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span>카카오 주문하기, 네이버 플레이스 오더 등 <strong>모바일 사전 예약 결제 채널 완벽 구축</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span>12:00 ~ 13:30 피크 아워 전용 <strong>'핵심 간소화 메뉴' 전면 노출</strong></span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span>자동 에스프레소 추출 및 라벨 스티커 디스펜서 활용한 동선 최소화</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-neutral-800 p-8 rounded-3xl border border-neutral-700 relative">
+                        <div class="absolute -top-3 -right-3 bg-sage text-white text-xs px-3 py-1 rounded-full font-bold">
+                            효과 입증
+                        </div>
+                        <h4 class="text-gold font-bold mb-4"><i class="fa-solid fa-bolt mr-2"></i> 스마트 최적화 동선 시뮬레이션</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-xs text-neutral-400 mb-1">
+                                    <span>기존 전통 바 동선 (평균 제조시간)</span>
+                                    <span class="text-rose-400">110초</span>
+                                </div>
+                                <div class="w-full bg-neutral-700 h-2 rounded-full">
+                                    <div class="bg-rose-400 h-2 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between text-xs text-neutral-400 mb-1">
+                                    <span>디바이스 연동 및 피크타임 라벨 동선</span>
+                                    <span class="text-emerald-400">45초</span>
+                                </div>
+                                <div class="w-full bg-neutral-700 h-2 rounded-full">
+                                    <div class="bg-emerald-400 h-2 rounded-full" style="width: 41%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-neutral-700 text-xs text-neutral-400 leading-relaxed">
+                            ※ 바리스타의 좌우 불필요 이동 동선을 차단하고 머신 옆 자동 컵 낙하 환경을 만들면 전체 피크 타임 생산성이 <strong class="text-white">약 2.4배</strong>까지 늘어납니다.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Strategy 2: Premium Bakery -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center pt-8">
+                    <div class="lg:order-2 space-y-6">
+                        <div class="text-xs font-bold uppercase tracking-wider text-gold">Strategy 02</div>
+                        <h3 class="text-2xl md:text-3xl font-bold font-sans">
+                            수준 높은 식감의 프리미엄 디저트 & 웰빙 페어링
+                        </h3>
+                        <p class="text-neutral-400 text-sm md:text-base leading-relaxed">
+                            3040 직장인은 기성 냉동 생지가 아닌, 한 입을 먹더라도 풍성한 버터 향과 식감이 훌륭한 구움과자(휘낭시에, 까눌레, 패스트리)와 스페셜티 베이커리에 높은 가치를 지불합니다.
+                        </p>
+                        <ul class="space-y-3 text-sm text-neutral-300">
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span><strong>인기 로컬 구움과자 숍과의 제휴 배송</strong> 또는 매장 내 직접 구워 버터 향 후각 유입 유도</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span>부담 없는 오전 식사용 크루아상 샌드위치 + 아메리카노 모닝 세트(RTD) 구성</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-gold mr-3"><i class="fa-solid fa-check"></i></span>
+                                <span>무상 디카페인 원두 변경 및 비건 지향 오트밀크의 대중적 전면 배치</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="lg:order-1 aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border-4 border-neutral-800 bg-neutral-700">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=800" 
+                             alt="Premium pastry with espresso cup" 
+                             class="w-full h-full object-cover"
+                             onerror="this.src='https://placehold.co/800x600/333333/ffffff?text=Premium+Pastries'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zoning Concept Section -->
+    <section id="zoning" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="font-serif text-xs uppercase tracking-widest text-gold font-bold mb-3">Architectural Zoning</h2>
+                <p class="text-3xl md:text-4xl font-bold text-espresso">공간 이원화: 혼돈을 제어하는 최적 레이아웃</p>
+                <p class="text-neutral-500 mt-4">복잡하고 활기가 넘치면서도 아늑한 휴식 공간을 제공할 수 있는 혁신적인 동선 이원화 설계입니다.</p>
+            </div>
+
+            <!-- Spatial diagram layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+                <div class="lg:col-span-4 space-y-6 flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="p-6 bg-latte rounded-2xl border border-neutral-200">
+                            <h4 class="text-lg font-bold text-sage mb-2 flex items-center">
+                                <span class="w-2 h-2 rounded-full bg-sage mr-2"></span>
+                                A존: 스피디 테이크아웃&픽업 영역
+                            </h4>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                매장 출입문 바로 앞 전면에 바코드를 읽을 수 있는 키오스크와 스마트 픽업 스테이션을 배치합니다. 주문 후 대기하는 동안 내부 손님들의 동선을 침해하지 않도록 독립된 서서 대기할 수 있는 벤치를 제공합니다.
+                            </p>
+                        </div>
+                        <div class="p-6 bg-linen rounded-2xl border border-neutral-200">
+                            <h4 class="text-lg font-bold text-gold mb-2 flex items-center">
+                                <span class="w-2 h-2 rounded-full bg-gold mr-2"></span>
+                                B존: 아늑하고 독립된 리프레시 라운지
+                            </h4>
+                            <p class="text-sm text-neutral-600 leading-relaxed">
+                                카운터에서 보이지 않고 매장 내부로 깊게 들어오는 곳에 파티션이나 플랜테리어(화분)를 배치합니다. 따뜻한 간접조명과 노트북/태블릿용 전기 콘센트가 지원되는 조용한 1-2인석 중심 레이아웃입니다.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-espresso text-white rounded-2xl">
+                        <p class="text-xs text-gold uppercase tracking-widest font-bold mb-1">핵심 인테리어 전략</p>
+                        <p class="text-sm text-neutral-300 font-medium">"출입문 앞의 시끌벅적함이 리프레시 소파 영역까지 유입되지 않도록 우드 루버 가벽이나 식물을 적절히 활용하세요."</p>
+                    </div>
+                </div>
+
+                <!-- 2D Schematic Map of the Cafe -->
+                <div class="lg:col-span-8 bg-latte p-8 rounded-3xl border border-neutral-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <h4 class="font-bold text-espresso"><i class="fa-solid fa-map-location-dot text-sage mr-2"></i> 스마트 오피스 카페 표준 평면 설계도</h4>
+                            <span class="text-xs text-neutral-500">도면상 우측이 카페 출입구 기준</span>
+                        </div>
+                        
+                        <!-- Mini Interactive Map Grid -->
+                        <div class="grid grid-cols-12 gap-4 h-64 md:h-80 bg-white p-6 rounded-2xl border border-neutral-200 shadow-inner relative">
+                            <!-- B존 (휴식 구역) - 왼쪽 배치 -->
+                            <div class="col-span-6 bg-sage/10 rounded-xl border-2 border-dashed border-sage p-4 flex flex-col justify-between items-center text-center cursor-pointer hover:bg-sage/20 transition">
+                                <div class="text-sage text-2xl"><i class="fa-solid fa-couch"></i></div>
+                                <div>
+                                    <h5 class="font-bold text-xs md:text-sm text-sage">B존: 리프레시 라운지</h5>
+                                    <p class="text-[10px] text-neutral-500 mt-1">간접 조명 / 아늑한 우드 가구 / 소형 파티션 적용 구역</p>
+                                </div>
+                            </div>
+
+                            <!-- 파티션 장벽 (시각적 구분선) -->
+                            <div class="col-span-1 flex flex-col justify-around items-center py-4 text-gold opacity-60">
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                                <i class="fa-solid fa-leaf"></i>
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                            </div>
+
+                            <!-- A존 (픽업/대기 구역) - 오른쪽 배치 -->
+                            <div class="col-span-5 bg-gold/10 rounded-xl border-2 border-dashed border-gold p-4 flex flex-col justify-between items-center text-center cursor-pointer hover:bg-gold/20 transition">
+                                <div class="text-gold text-2xl"><i class="fa-solid fa-hourglass-half"></i></div>
+                                <div>
+                                    <h5 class="font-bold text-xs md:text-sm text-gold">A존: 스피드 테이크아웃</h5>
+                                    <p class="text-[10px] text-neutral-500 mt-1">스마트 오더 전용 픽업 바 / 빠른 라벨링 동선 기기</p>
+                                </div>
+                            </div>
+
+                            <!-- 출입구 표시 -->
+                            <div class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-2 bg-espresso text-white text-[10px] px-2 py-1 rounded-md font-bold rotate-90 uppercase">
+                                Entrance
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-between items-center gap-4 mt-6 pt-6 border-t border-neutral-200 text-xs text-neutral-500">
+                        <span class="flex items-center"><i class="fa-solid fa-info-circle text-sage mr-2"></i> 구역을 클릭하거나 마우스를 올려 효과를 체감해보세요.</span>
+                        <div class="flex gap-4">
+                            <span class="flex items-center"><span class="w-3 h-3 rounded bg-sage/20 border border-sage mr-1"></span> 리프레시 영역</span>
+                            <span class="flex items-center"><span class="w-3 h-3 rounded bg-gold/20 border border-gold mr-1"></span> 초고속 픽업 영역</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section id="calculator" class="py-20 bg-latte">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-gold/10 text-gold px-3 py-1 rounded-full text-xs font-semibold">
+                        <i class="fa-solid fa-calculator"></i>
+                        <span>피크타임 시뮬레이터</span>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-espresso leading-tight">
+                        대기 시간 15초 단축의<br>엄청난 매출 상승 효과
+                    </h2>
+                    <p class="text-neutral-600 text-sm md:text-base leading-relaxed">
+                        오피스 상권 카페의 점심 피크타임(90분) 동안 바리스타 동선 개선, 스마트 오더 연동 등을 통해 대기 시간이 단축되었을 때 얻을 수 있는 추가 잠재 매출을 즉시 시뮬레이션해 보세요.
+                    </p>
+                    <div class="bg-white p-5 rounded-2xl border border-neutral-200 text-xs text-neutral-500">
+                        <p class="font-bold text-espresso mb-1"><i class="fa-solid fa-lightbulb text-gold mr-1"></i> 계산 로직 공식</p>
+                        <span>(단축시간 비율에 따른 주문 수용 능력 향상분) × (평균 객단가) × (피크 아워 일수)</span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-white p-8 rounded-3xl border border-neutral-200 shadow-xl">
+                    <h3 class="text-xl font-bold mb-6 text-espresso flex items-center justify-between">
+                        <span><i class="fa-solid fa-gears text-sage mr-2"></i> 변수 시뮬레이터 입력</span>
+                        <span class="text-xs text-neutral-400 font-normal">슬라이더를 조절하세요</span>
+                    </h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Input 1 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-neutral-700">평균 음료 객단가 (KRW)</label>
+                                <span class="text-sage font-bold" id="valDrinkPrice">4,500원</span>
+                            </div>
+                            <input type="range" id="inputDrinkPrice" min="1500" max="8000" step="500" value="4500" class="w-full h-2 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-sage">
+                        </div>
+
+                        <!-- Input 2 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-neutral-700">현재 피크타임(90분) 평균 판매 잔 수</label>
+                                <span class="text-sage font-bold" id="valCurrentCups">120잔</span>
+                            </div>
+                            <input type="range" id="inputCurrentCups" min="30" max="350" step="10" value="120" class="w-full h-2 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-sage">
+                        </div>
+
+                        <!-- Input 3 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-semibold text-neutral-700">스마트 시스템을 통한 시간 단축 목표</label>
+                                <span class="text-gold font-bold" id="valSavedTime">20초 단축</span>
+                            </div>
+                            <input type="range" id="inputSavedTime" min="5" max="60" step="5" value="20" class="w-full h-2 bg-neutral-200 rounded-lg appearance-none cursor-pointer accent-gold">
+                        </div>
+
+                        <!-- Result Area -->
+                        <div class="mt-8 p-6 bg-sage/5 rounded-2xl border border-sage/20 text-center">
+                            <p class="text-xs text-neutral-500 uppercase tracking-widest font-semibold mb-2">월 예상 매출 추가 증가액 (영업일 22일 기준)</p>
+                            <h3 class="text-3xl md:text-4xl font-extrabold text-sage" id="calculatedResult">0원</h3>
+                            <p class="text-xs text-neutral-400 mt-2">
+                                피크 시간 동안 약 <strong class="text-espresso" id="calculatedExtraCups">0잔</strong>을 더 판매할 수 있는 처리 속도에 해당합니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Diagnostic Quiz -->
+    <section id="diagnostic" class="py-20 max-w-4xl mx-auto px-6">
+        <div class="bg-white rounded-3xl border border-latte shadow-2xl p-8 md:p-12">
+            <div class="text-center mb-8">
+                <span class="text-xs font-bold uppercase tracking-wider text-gold bg-gold/10 px-3 py-1 rounded-full"><i class="fa-solid fa-stethoscope mr-1"></i> Quick Diagnosis</span>
+                <h3 class="text-2xl md:text-3xl font-bold mt-4 text-espresso">우리 카페 피크타임 위기 극복 진단</h3>
+                <p class="text-neutral-500 text-sm mt-2">간단히 3개 질문에 답하여 매장 상황에 최적화된 성공 전략 처방을 받아보세요.</p>
+            </div>
+
+            <!-- Quiz Steps Container -->
+            <div class="space-y-8" id="quizContainer">
+                <!-- Question 1 -->
+                <div class="question-step" data-step="1">
+                    <p class="font-bold text-base mb-4 text-neutral-800">Q1. 점심시간(12:00~13:30)에 대기하는 손님들의 밀도나 상황은 어떠한가요?</p>
+                    <div class="grid grid-cols-1 gap-3">
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q1" value="A" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage" checked>
+                            <span class="ml-3 text-sm text-neutral-700">매장 안이 줄 서는 손님과 앉아 있는 손님으로 뒤엉켜 무척 혼잡하다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q1" value="B" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">손님은 어느 정도 오지만, 음료 제조 속도가 느려 픽업 대기가 길다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q1" value="C" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">대기 시간은 적당하나, 주문 단가(객단가)가 낮아 매출 총액이 아쉽다.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="question-step" data-step="2">
+                    <p class="font-bold text-base mb-4 text-neutral-800">Q2. 현재 우유 변경 옵션(오트, 아몬드 등)이나 건강 관련 디저트 비중은?</p>
+                    <div class="grid grid-cols-1 gap-3">
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q2" value="A" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage" checked>
+                            <span class="ml-3 text-sm text-neutral-700">일반 우유와 디카페인 원두 변경만 갖추고 있다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q2" value="B" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">다양한 대체 밀크와 디카페인이 제공되나, 손님에게 적극 홍보되지 않는다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q2" value="C" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">오트밀크, 대체당 시럽, 글루텐 프리 구움과자까지 탄탄하게 마케팅 중이다.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="question-step" data-step="3">
+                    <p class="font-bold text-base mb-4 text-neutral-800">Q3. 모바일 스마트 오더나 사전 패스트오더 시스템 구축 상황은 어떠합니까?</p>
+                    <div class="grid grid-cols-1 gap-3">
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q3" value="A" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage" checked>
+                            <span class="ml-3 text-sm text-neutral-700">아직 카운터 대면 대면 결제나 전형적인 대형 무인 키오스크 1대 수준이다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q3" value="B" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">네이버나 패스오더 앱을 쓰고 있으나 알림을 받는 연동 동선이 원활하지 않다.</span>
+                        </label>
+                        <label class="flex items-center p-4 bg-linen border border-latte rounded-xl cursor-pointer hover:border-sage transition">
+                            <input type="radio" name="q3" value="C" class="w-4 h-4 text-sage border-neutral-300 focus:ring-sage">
+                            <span class="ml-3 text-sm text-neutral-700">대다수 고객이 미리 주문 후 지정 구역에서 바로 픽업해 대기가 거의 없다.</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-6">
+                    <button onclick="calculateDiagnosticResult()" class="w-full bg-sage text-white py-4 rounded-xl font-bold hover:bg-darkSage transition shadow-lg text-lg">
+                        진단 결과 확인하기
+                    </button>
+                </div>
+            </div>
+
+            <!-- Result Box (Hidden by default) -->
+            <div id="diagnosticResult" class="hidden mt-8 p-6 bg-latte rounded-2xl border border-neutral-200">
+                <div class="flex items-center space-x-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-gold/20 text-gold flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs text-neutral-500">진단 처방 보고서</p>
+                        <h4 class="text-xl font-bold text-espresso" id="resultTitle">솔루션 명칭</h4>
+                    </div>
+                </div>
+                <p class="text-neutral-600 text-sm leading-relaxed mb-6" id="resultDesc">
+                    매장 개선 사항에 대안이 명확해질 것입니다.
+                </p>
+                <div class="bg-white p-5 rounded-xl border border-neutral-200 space-y-3">
+                    <h5 class="text-xs font-extrabold uppercase tracking-widest text-sage"><i class="fa-solid fa-wand-magic-sparkles mr-1"></i> 당장 실행해야 할 핵심 Action Point</h5>
+                    <ul class="text-xs text-neutral-600 space-y-2 list-disc pl-4" id="resultActionList">
+                        <!-- Points go here -->
+                    </ul>
+                </div>
+                <button onclick="resetDiagnostic()" class="mt-6 text-sm text-sage font-semibold hover:underline block text-center mx-auto">
+                    다시 테스트하기 <i class="fa-solid fa-rotate-left ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="bg-espresso text-neutral-400 py-12 border-t border-neutral-800">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="space-y-4">
+                <h4 class="font-serif text-white font-bold tracking-wider text-lg">COFFEE INSIGHT</h4>
+                <p class="text-xs text-neutral-500 leading-relaxed">
+                    대한민국 커피 시장의 거시적 데이터 분석 및 상권별 특화 성공 전략 플랫폼. 
+                    2025-2026 비즈니스 아웃룩을 지원합니다.
+                </p>
+            </div>
+            <div>
+                <h5 class="text-sm font-bold text-white mb-4">바로가기</h5>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#trends" class="hover:text-gold transition">커피 시장 트렌드</a></li>
+                    <li><a href="#strategies" class="hover:text-gold transition">피크타임 오더 효율화</a></li>
+                    <li><a href="#zoning" class="hover:text-gold transition">공간 이원화 배치</a></li>
+                    <li><a href="#calculator" class="hover:text-gold transition">잠재 매출 시뮬레이터</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <h5 class="text-sm font-bold text-white">전략 리포트 다운로드</h5>
+                <p class="text-xs text-neutral-500">
+                    상기 핵심 성공 가이드를 구글 드라이브 문서 형태로 연동하여 간편하게 확인하실 수 있습니다.
+                </p>
+                <a href="https://docs.google.com/document/u/0/create" target="_blank" class="inline-block bg-neutral-800 border border-neutral-700 text-white hover:bg-neutral-700 text-xs px-4 py-2 rounded-lg font-medium transition">
+                    구글 문서 연동하기 <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-[10px]"></i>
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 border-t border-neutral-800 mt-12 pt-6 text-center text-[10px] text-neutral-600">
+            &copy; 2026 COFFEE INSIGHT. All rights reserved. 대한민국 서울 오피스 전력 특화 분석.
+        </div>
+    </footer>
+
+    <!-- Interactive Script logic -->
+    <script>
+        // --- ROI CALCULATOR LOGIC ---
+        const inputPrice = document.getElementById('inputDrinkPrice');
+        const inputCups = document.getElementById('inputCurrentCups');
+        const inputSavedTime = document.getElementById('inputSavedTime');
+
+        const valPrice = document.getElementById('valDrinkPrice');
+        const valCups = document.getElementById('valCurrentCups');
+        const valSavedTime = document.getElementById('valSavedTime');
+
+        const resultDisplay = document.getElementById('calculatedResult');
+        const extraCupsDisplay = document.getElementById('calculatedExtraCups');
+
+        function formatCurrency(number) {
+            return new Intl.NumberFormat('ko-KR', { style: 'currency', currency: 'KRW' }).format(number);
+        }
+
+        function calculateROI() {
+            const price = parseInt(inputPrice.value);
+            const cups = parseInt(inputCups.value);
+            const savedTime = parseInt(inputSavedTime.value);
+
+            // Update range view labels
+            valPrice.innerText = price.toLocaleString() + '원';
+            valCups.innerText = cups.toLocaleString() + '잔';
+            valSavedTime.innerText = savedTime + '초 단축';
+
+            // Formula Logic:
+            // Assume currently cups are sold in 90 minutes. 
+            // Currently, average serving speed per cup = 5400 seconds (90 mins) / cups
+            const currentSpeed = 5400 / cups;
+            
+            // New serving speed with optimization:
+            const optimizedSpeed = Math.max(10, currentSpeed - savedTime); // Max threshold constraint
+            
+            // Expected cups served:
+            const expectedCups = Math.min(350, Math.floor(5400 / optimizedSpeed));
+            
+            // Extra cups:
+            const extraCups = Math.max(0, expectedCups - cups);
+            
+            // Month revenue (22 business days):
+            const extraRevenue = extraCups * price * 22;
+
+            resultDisplay.innerText = '+' + formatCurrency(extraRevenue);
+            extraCupsDisplay.innerText = '하루 약 ' + extraCups + '잔';
+        }
+
+        // Initialize ROI sliders
+        inputPrice.addEventListener('input', calculateROI);
+        inputCups.addEventListener('input', calculateROI);
+        inputSavedTime.addEventListener('input', calculateROI);
+        calculateROI();
+
+        // --- DIAGNOSTIC QUIZ LOGIC ---
+        function calculateDiagnosticResult() {
+            const q1 = document.querySelector('input[name="q1"]:checked').value;
+            const q2 = document.querySelector('input[name="q2"]:checked').value;
+            const q3 = document.querySelector('input[name="q3"]:checked').value;
+
+            const resultContainer = document.getElementById('diagnosticResult');
+            const quizContainer = document.getElementById('quizContainer');
+            
+            const resultTitle = document.getElementById('resultTitle');
+            const resultDesc = document.getElementById('resultDesc');
+            const resultActionList = document.getElementById('resultActionList');
+
+            // Logic to formulate tailored solution based on answers
+            quizContainer.classList.add('hidden');
+            resultContainer.classList.remove('hidden');
+
+            let title = "";
+            let description = "";
+            let actions = [];
+
+            if (q1 === "A" && q3 === "A") {
+                title = "하드웨어 동선 이원화 및 무접촉 스마트 오더 패키지";
+                description = "현재 귀하의 매장은 물리적인 혼잡도가 높아 손님들이 들어오기 꺼리는 병목을 가지고 있습니다. 픽업 대기 손님을 밖으로 빼고 스마트 오더율을 최소 40% 이상으로 유도해야 합니다.";
+                actions = [
+                    "매장 입구에 픽업 알림판 모니터 전면 배치",
+                    "카운터 포스 대신 QR 테이블 주문 및 스마트폰 패스트 오더 가입 활성화",
+                    "안쪽 좌석 구역과의 동선을 나무 화분 등 '플랜테리어' 가벽으로 단절시킴"
+                ];
+            } else if (q1 === "B" || q3 === "B") {
+                title = "시간당 회전율을 2.5배 높이는 추출 프로세스 가속화 솔루션";
+                description = "주문 수요는 충분하나 메뉴 생산 속도가 따라가지 못해 손실이 발생하는 상태입니다. 피크타임 오퍼레이션의 단순화와 주방 레이아웃 전면 리팩토링이 필요합니다.";
+                actions = [
+                    "12:00~13:30 전용 '초고속 단축형 메뉴판' 전면 교환",
+                    "두 번 눌러야 하는 원두 추출 버튼을 단 한번으로 통합하는 자동 탬핑 머신 검토",
+                    "바리스타들의 좌우 불필요 꼬임 동선 차단 (컵낙하 - 머신 - 픽업 바 1열 배치)"
+                ];
+            } else {
+                title = "단가 상승 및 3040 맞춤 웰빙 시그니처 페어링";
+                description = "대기 제어는 양호하지만, 가볍게 사가는 목적형 1회 주문 객단가가 너무 낮아 고전하는 상황입니다. 3040 세대가 열광할만한 추가 가심비 가치를 제안해야 합니다.";
+                actions = [
+                    "천연 버터 함량이 높은 프리미엄 휘낭시에, 솔티드 카라멜 구움과자 라인 강화",
+                    "건강 및 위장 부담을 줄이는 오트 옵션 홍보 강화를 통한 800원 가치 극대화",
+                    "식사용 모닝 베이커리 샌드위치 세트 메뉴의 포장 사전 완제화(RTD) 구성"
+                ];
+            }
+
+            resultTitle.innerText = title;
+            resultDesc.innerText = description;
+            
+            // Clear actions first
+            resultActionList.innerHTML = "";
+            actions.forEach(act => {
+                const li = document.createElement('li');
+                li.innerHTML = `<strong>${act.split(' ')[0]}</strong> ${act.substring(act.indexOf(' '))}`;
+                resultActionList.appendChild(li);
+            });
+        }
+
+        function resetDiagnostic() {
+            document.getElementById('quizContainer').classList.remove('hidden');
+            document.getElementById('diagnosticResult').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
